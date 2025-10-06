@@ -1,0 +1,14 @@
+{
+  "buildCommand": "echo 'window.ENV={N8N_WEBHOOK_URL:\"'$N8N_WEBHOOK_URL'\"};' > public/env.js",
+  "outputDirectory": "public",
+  "routes": [
+    {
+      "src": "/env.js",
+      "dest": "/env.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

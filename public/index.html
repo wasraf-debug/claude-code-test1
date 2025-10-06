@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Terminal - Chatbot Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix Rain Canvas -->
+    <canvas id="matrixCanvas"></canvas>
+
+    <div class="terminal-container">
+        <!-- Terminal Header -->
+        <div class="terminal-header">
+            <div class="terminal-title">
+                <span class="matrix-text">MATRIX TERMINAL v1.0</span>
+                <span class="blink">_</span>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">SYSTEM ONLINE</span>
+            </div>
+        </div>
+
+        <!-- Boot Sequence (shown on load) -->
+        <div class="boot-sequence" id="bootSequence">
+            <div class="boot-line">Initializing neural network...</div>
+            <div class="boot-line">Loading chatbot protocols...</div>
+            <div class="boot-line">Establishing connection...</div>
+            <div class="boot-line">System ready.</div>
+        </div>
+
+        <!-- Chat Window -->
+        <div class="chat-window" id="chatWindow">
+            <div class="welcome-message">
+                <span class="prompt">&gt;</span> Welcome to the Matrix Terminal. How can I assist you today?
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <span class="input-prompt">&gt;</span>
+            <input
+                type="text"
+                id="userInput"
+                class="terminal-input"
+                placeholder="Enter your message..."
+                autocomplete="off"
+            >
+            <button id="sendButton" class="send-button">SEND</button>
+        </div>
+    </div>
+
+    <script src="env.js"></script>
+    <script src="config.js"></script>
+    <script src="matrix-rain.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
